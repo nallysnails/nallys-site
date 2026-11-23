@@ -54,3 +54,11 @@ body{background:#F4EEE8;color:#4A4039;font-family:"Avenir Next",Avenir,Arial,san
 
 /* Navigation uniforme, sous-menus en colonne */
 .site-nav > a,.site-nav > .nav-category > summary{font-family:inherit;font-size:12px;font-weight:400;line-height:1.5;letter-spacing:normal}.site-nav .nav-submenu{display:flex;flex-direction:column;gap:0}.site-nav .nav-category:not([open]) > .nav-submenu{display:none}.site-nav .nav-submenu a{display:block;width:100%;font-size:12px;line-height:1.5;margin:0}.site-nav > .nav-category{font:inherit}
+
+/* Galeries : dimensions fluides, photos et légendes alignées. */
+.gallery{grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 20px;align-items:start}
+.gallery figure{min-width:0;margin:0}
+.gallery figure > a{display:block}
+.gallery img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:contain;background:#f4eee6}
+.gallery figcaption{margin:10px 0 0;font-size:13px;line-height:1.5;letter-spacing:.3px}
+@media(max-width:700px){.gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 12px}.gallery figcaption{font-size:12px}}
