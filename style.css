@@ -62,3 +62,7 @@ body{background:#F4EEE8;color:#4A4039;font-family:"Avenir Next",Avenir,Arial,san
 .gallery img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:contain;background:#f4eee6}
 .gallery figcaption{margin:10px 0 0;font-size:13px;line-height:1.5;letter-spacing:.3px}
 @media(max-width:700px){.gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 12px}.gallery figcaption{font-size:12px}}
+
+.nouveautes .cards{grid-template-columns:repeat(2,minmax(0,1fr))}.nouveau-prix{font-weight:600}#strass,#fils{scroll-margin-top:24px}@media(max-width:700px){.nouveautes .cards{grid-template-columns:1fr}}
+
+.eclat-photo{max-width:480px;margin:28px auto}.eclat-photo img{display:block;width:100%;height:auto}.eclat-photo figcaption{font-size:12px;line-height:1.6;color:#796855;margin-top:10px;text-align:center}
