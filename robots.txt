@@ -1,2 +1,3 @@
 User-agent: *
-Disallow: /
+Disallow: /journal-gainage
+Disallow: /journal-reflets
